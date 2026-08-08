@@ -1,0 +1,24 @@
+{
+  "name": "shotgraph",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A renameable, open-source production tracker for shots, assets, tasks, review, schedules, and pipeline context.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node server.mjs --root dist",
+    "desktop:dev": "tauri dev",
+    "desktop:build": "tauri build",
+    "desktop:build:app": "tauri build --bundles app",
+    "desktop:check": "cargo check --manifest-path src-tauri/Cargo.toml",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

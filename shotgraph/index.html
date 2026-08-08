@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1422" />
+    <meta name="description" content="Production intelligence for every frame." data-brand-description />
+    <title>Production tracker</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>JavaScript is required to run the production workspace.</noscript>
+    <input class="hidden-file-input" type="file" accept="application/json,.json" data-import-file />
+    <input class="hidden-file-input" type="file" accept=".csv,text/csv" data-import-data />
+    <input class="hidden-file-input" type="file" accept="video/*,image/*,.pdf" data-version-file />
+    <input class="hidden-file-input" type="file" accept="application/json,.json" data-toolkit-file />
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
