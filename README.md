@@ -1,11 +1,17 @@
-## 👋 Hey, I'm M Hadi
+## Hey, I'm M Hadi
 
-I'm a multimedia creator of 7+ years with a passion for exploring the boundaries of creativity through the latest technology. I believe in the power of prototyping with technology to unlock creative potential. Below, I've compiled some of my favorite eexperiments. Some are half-baked, and some never made it past a simple prototype. But the beauty is in the ability to have a prototype rather than just an idea lost in a notes app somewhere. Some of my favorite experiments include:
+I build tools at the intersection of filmmaking and technology, with a focus on editing, post-production, and creative workflows.
 
-- [Unrender](https://github.com/mhadifilms/unrender): Rendering an editor's timeline compresses everything into one file. Unrender breaks it back into shots and stems
-- [DVR](https://github.com/mhadifilms/dvr): A DaVinci Resolve CLI & MCP Server for using the Resolve API to easily automate thousands of video editing tasks
-- [TrailerDB](https://github.com/mhadifilms/trailerdb): The first database of film trailers across every language, movie, and TV series - all collected in one view with analytics and links
-- [Cropaway](https://github.com/mhadifilms/cropaway): A lightweight Mac desktop app for cropping and segmenting videos with simple video or bounding box export (supports AI tracking)
+### Selected projects
 
+- [Unrender](https://github.com/mhadifilms/unrender) — Turn a flattened video back into editable shots, scenes, dialogue, audio layers, and timelines.
+- [DVR](https://github.com/mhadifilms/dvr) — A CLI, Python library, and MCP server for automating DaVinci Resolve.
+- [PRPR](https://github.com/mhadifilms/prpr) — A CLI, Python library, and MCP server for Adobe Premiere Pro.
+- [Cropaway](https://github.com/mhadifilms/cropaway) — A macOS tool for cropping, masking, and segmenting video.
+- [TrailerDB](https://github.com/mhadifilms/trailerdb) — A searchable database of film and TV trailers across languages.
+- [Onebar](https://github.com/mhadifilms/onebar) — A native macOS search bar for apps, files, clipboard history, and actions.
 
-Feel free to play around, tweak, and experiment with any of the repos - have fun :)
+### More experiments
+
+- [Toolbridge MCP](https://github.com/mhadifilms/toolbridge-mcp) — Share MCP servers and permission rules across agent clients.
+- [MarkItDown](https://github.com/mhadifilms/markitdown) — An early GPT experiment for converting text into Markdown, HTML, or plain text.
