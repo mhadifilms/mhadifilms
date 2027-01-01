@@ -13,5 +13,5 @@ I build tools at the intersection of filmmaking and technology, with a focus on 
 
 ### More experiments
 
-- [Toolbridge MCP](https://github.com/mhadifilms/toolbridge-mcp) — Share MCP servers and permission rules across agent clients.
+- [Toolbridge](https://github.com/mhadifilms/toolbridge) — Share MCP servers and permission rules across agent clients.
 - [MarkItDown](https://github.com/mhadifilms/markitdown) — An early GPT experiment for converting text into Markdown, HTML, or plain text.
