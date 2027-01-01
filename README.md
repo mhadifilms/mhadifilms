@@ -1,17 +1,27 @@
-## Hey, I'm M Hadi
+# Hey, I'm M Hadi.
 
-I build tools at the intersection of filmmaking and technology, with a focus on editing, post-production, and creative workflows.
+I started out as a video editor and filmmaker. These days, a lot of what I build comes from something I wish existed while editing.
 
-### Selected projects
+At [sync. labs](https://sync.so), I work across filmmaking and creative technology. Outside of work, I make films, take photos, and experiment with software.
 
-- [Unrender](https://github.com/mhadifilms/unrender) — Turn a flattened video back into editable shots, scenes, dialogue, audio layers, and timelines.
-- [DVR](https://github.com/mhadifilms/dvr) — A CLI, Python library, and MCP server for automating DaVinci Resolve.
-- [PRPR](https://github.com/mhadifilms/prpr) — A CLI, Python library, and MCP server for Adobe Premiere Pro.
-- [Cropaway](https://github.com/mhadifilms/cropaway) — A macOS tool for cropping, masking, and segmenting video.
-- [TrailerDB](https://github.com/mhadifilms/trailerdb) — A searchable database of film and TV trailers across languages.
-- [Onebar](https://github.com/mhadifilms/onebar) — A native macOS search bar for apps, files, clipboard history, and actions.
+[My website](https://mhadifilms.com) · [Photography & films](https://awaiten.com)
 
-### More experiments
+### Filmmaking & post-production
 
-- [Toolbridge](https://github.com/mhadifilms/toolbridge) — Share MCP servers and permission rules across agent clients.
-- [MarkItDown](https://github.com/mhadifilms/markitdown) — An early GPT experiment for converting text into Markdown, HTML, or plain text.
+| Project | What it does |
+| :--- | :--- |
+| [**Unrender**](https://github.com/mhadifilms/unrender) | Reconstruct a flattened video into shots, dialogue, audio layers, and an editable timeline. |
+| [**dvr**](https://github.com/mhadifilms/dvr) | Automate DaVinci Resolve through a CLI, Python library, or MCP server. [Docs](https://mhadifilms.github.io/dvr/) |
+| [**prpr**](https://github.com/mhadifilms/prpr) | Bring the same automation to Adobe Premiere Pro. [Docs](https://mhadifilms.github.io/prpr/) |
+| [**Cropaway**](https://github.com/mhadifilms/cropaway) | Crop, mask, and track objects in video on macOS and Windows. |
+| [**TrailerDB**](https://github.com/mhadifilms/trailerdb) | A database of film trailers across languages. [Website](https://trailerdb.org/) |
+
+### Other things I'm building
+
+| Project | What it does |
+| :--- | :--- |
+| [**onebar**](https://github.com/mhadifilms/onebar) | Search your Mac and trigger actions in apps from a single keyboard shortcut. |
+| [**Toolbridge**](https://github.com/mhadifilms/toolbridge) | Connect different AI agents to the same MCP servers, credentials, and permission rules. |
+
+One of my earliest GPT experiments was [MarkItDown](https://github.com/mhadifilms/markitdown), which turns plain text into formatted Markdown or HTML.
+
